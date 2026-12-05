@@ -12,19 +12,25 @@
 <p class="lead">Son güncelleme: 5 Aralık 2026</p>
 
 <h2>Okunan veriler</h2>
-<p>Takvim Köprüsü, yalnızca sizin seçtiğiniz iPhone takvimlerindeki etkinliklerin başlığını, başlangıç ve bitiş zamanını, tüm gün bilgisini, konumunu, notunu, düzenleyen ve katılımcıların adlarını ve meşgul / boş durumunu okur. Kişi adları Google Takvim kopyasının notuna düz metin olarak yazılır; Google’ın katılımcı alanına konmaz, bu yüzden kimseye davet ya da e-posta gitmez.</p>
+<p>Takvim Köprüsü, yalnızca sizin seçtiğiniz iPhone (Outlook / Exchange) takvimlerindeki etkinliklerin başlığını, başlangıç ve bitiş zamanını, tüm gün bilgisini, konumunu, notunu, düzenleyen ve katılımcıların adlarını ve meşgul / boş durumunu okur.</p>
+<p>"Google'dan Outlook'a" seçeneğini açarsanız (varsayılan kapalı), ayrıca seçtiğiniz Google takvimlerinin listesini ve bu takvimlerdeki etkinliklerin başlığını, zamanını, konumunu, meşgul / boş durumunu ve daveti reddedip reddetmediğinizi okur.</p>
 
 <h2>Verilerin gittiği yer</h2>
-<p>Bu bilgiler yalnızca sizin Google hesabınızdaki, uygulamanın açtığı "Outlook" takvimine yazılır. Uygulamanın kendi sunucusu yoktur; veriler Google dışında hiçbir yere gönderilmez, satılmaz, paylaşılmaz ve reklam ya da analiz için kullanılmaz.</p>
+<p>Outlook etkinlikleri yalnızca sizin Google hesabınızdaki, uygulamanın açtığı "Outlook" takvimine yazılır. Kişi adları bu kopyanın notuna düz metin olarak yazılır; Google'ın katılımcı alanına konmaz.</p>
+<p>"Google'dan Outlook'a" açıksa Google etkinlikleri, iPhone'da sizin seçtiğiniz tek Outlook takvimine başlık, saat ve konumla eklenir. Outlook'tan Google'a kopyalanmış ya da Outlook'ta aynı başlık ve saatte zaten bulunan etkinlikler yeniden yazılmaz. Uygulama Outlook'ta yalnızca kendi eklediği kopyaları değiştirir ya da siler. Outlook kopyaları "özel" olarak işaretlenemez; takviminizi görebilen kişiler başlıkları görebilir.</p>
+<p>İki yönde de hiçbir kopyaya katılımcı eklenmez; uygulama kimseye davet, e-posta ya da bildirim göndermez.</p>
+<p>Uygulamanın kendi sunucusu yoktur. Veriler Google ve iPhone'unuzdaki takvim hesapları dışında hiçbir yere gönderilmez. Analiz, reklam ya da izleme yoktur; geliştiriciye hiçbir veri ulaşmaz.</p>
 
 <h2>Google verileri</h2>
-<p>Uygulama yalnızca <code>https://www.googleapis.com/auth/calendar.app.created</code> iznini ister. Bu izinle yalnızca kendi oluşturduğu takvimi görebilir ve değiştirebilir; diğer Google takvimlerinize, e-postanıza ya da başka Google verilerinize erişemez. Google API'lerinden alınan bilgilerin kullanımı, Sınırlı Kullanım (Limited Use) şartları dahil <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Hizmetleri Kullanıcı Verileri Politikası</a>'na uyar.</p>
+<p>Uygulama her zaman <code>https://www.googleapis.com/auth/calendar.app.created</code> iznini ister: bu izinle yalnızca kendi oluşturduğu "Outlook" takvimini görebilir ve değiştirebilir.</p>
+<p>"Google'dan Outlook'a" seçeneğini açarsanız ek olarak yalnızca okuma izinleri istenir: <code>calendar.calendarlist.readonly</code> (takvim listesi) ve <code>calendar.events.readonly</code> (etkinlikler). Bu izinlerle diğer Google takvimlerinizde hiçbir şey değiştirilemez. E-postanıza ya da başka Google verilerinize erişilmez.</p>
+<p>Google API'lerinden alınan bilgilerin kullanımı, Sınırlı Kullanım (Limited Use) şartları dahil <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Hizmetleri Kullanıcı Verileri Politikası</a>'na uyar. Google verileri yalnızca kopyalama için kullanılır; saklanmaz, aktarılmaz, satılmaz, reklam ya da yapay zekâ eğitimi için kullanılmaz.</p>
 
 <h2>Cihazda saklananlar</h2>
 <p>Google oturumunu sürdürmek için gereken yenileme belirteci yalnızca iPhone'un anahtar zincirinde saklanır. Seçtiğiniz takvimler ve son eşitlemenin sonucu (yalnızca sayılar) cihazda tutulur. Etkinlik içeriği cihazda ayrıca saklanmaz ve günlüğe yazılmaz.</p>
 
 <h2>Silme</h2>
-<p>Uygulamada Ayarlar → "Bağlantıyı kes" seçeneği belirteci cihazdan siler ve Google'daki iznini iptal eder. Kopyalanan etkinlikleri silmek için Google Takvim'de "Outlook" takvimini silmeniz yeterlidir. İzni ayrıca <a href="https://myaccount.google.com/permissions">Google hesabı izinleri</a> sayfasından da kaldırabilirsiniz.</p>
+<p>Uygulamada Ayarlar → "Bağlantıyı kes" seçeneği belirteci cihazdan siler ve Google'daki iznini iptal eder. Outlook'a eklenen kopyaları silmek için uygulamadaki "Outlook'taki kopyaları sil" seçeneğini kullanabilirsiniz. Google'daki kopyaları silmek için Google Takvim'de "Outlook" takvimini silmeniz yeterlidir. İzni ayrıca <a href="https://myaccount.google.com/permissions">Google hesabı izinleri</a> sayfasından da kaldırabilirsiniz.</p>
 
 <h2>İletişim</h2>
 <p>Sorularınız için: <a href="https://github.com/oferkal-code/takvim-koprusu-site/issues">github.com/oferkal-code/takvim-koprusu-site/issues</a></p>
